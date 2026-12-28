@@ -24,7 +24,7 @@ import tempfile
 try:
     import yaml
 except ImportError:
-    sys.exit("PyYAML required: python3 -m pip install pyyaml")
+    sys.exit("PyYAML required: python3 -m pip install --require-hashes -r requirements-ci.txt")
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 # The dev tree was renamed .Non-Distribute -> .dev; the old spelling is GONE
