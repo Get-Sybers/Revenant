@@ -81,7 +81,7 @@ from pathlib import Path
 try:
     import yaml
 except ImportError:
-    sys.exit("PyYAML required: pip install pyyaml")
+    sys.exit("PyYAML required: python3 -m pip install --require-hashes -r requirements-ci.txt")
 
 RAW_URL = ("https://gitlab.com/badsectorlabs/ludus/-/raw/{ref}"
            "/ludus-server/ansible/requirements.yml")

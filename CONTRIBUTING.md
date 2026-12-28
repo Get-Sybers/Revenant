@@ -41,7 +41,8 @@ python3 scripts/sync-ludus-stock-pins.py check    # stock-pin drift
 python3 scripts/check-module-availability.py      # blueprint module availability
 ```
 
-**Dependencies:** Python 3.11+ and `pyyaml` (`pip install pyyaml`). The
+**Dependencies:** Python 3.11+ and what `requirements-ci.txt` pins
+(`python3 -m pip install --require-hashes -r requirements-ci.txt`). The
 module-availability gate additionally needs `ansible` on `PATH` once it activates
 (it is off until the first blueprint lands — see `scripts/gates.yml`).
 
